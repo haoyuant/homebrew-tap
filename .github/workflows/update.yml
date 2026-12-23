@@ -1,4 +1,5 @@
 # Follows Tomrade's stable releases: each hour, moves the cask to the newest one.
+# GitHub turns a schedule off after 60 days without a commit here: enable it again under Actions.
 name: Update
 
 on:
