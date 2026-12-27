@@ -1,9 +1,9 @@
 cask "tomrade" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.34.0"
-  sha256 arm:   "0ff563e60086c8adc4e530b04cbdda27099be59081a110df4af8c293150f0c0b",
-         intel: "668569ca0f1d2f13e5621e6ec5f60419973f749e080d0d36fc8b187028720680"
+  version "0.35.0"
+  sha256 arm:   "3ccb657f910e61e721021ac5d112a01780c84463cb795055fc50a39d71fb2c33",
+         intel: "b1165284d1dc4f6b98e4e5ca9ebd2c2b7c023b40c5e175b1997b5f514bad81fa"
 
   url "https://download.tomrade.com/#{version}/Tomrade-#{version}-mac-#{arch}.dmg"
   name "Tomrade"
